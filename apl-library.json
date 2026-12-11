@@ -1,0 +1,20 @@
+{
+  "name": "dask_jobqueue",
+  "package": "dask-jobqueue",
+  "version": "1.0.0",
+  "title": "مكتبة dask_jobqueue للغة APL",
+  "description": "مكتبة dask_jobqueue للغة APL. كلمات عربية للغة APL تلف حزمة dask_jobqueue.",
+  "entry": "dask_jobqueue_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dask-jobqueue"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dask_jobqueue"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dask_jobqueue"
+}
