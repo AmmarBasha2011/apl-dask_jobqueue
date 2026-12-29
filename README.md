@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة dask_jobqueue للغة APL
 
 مكتبة dask_jobqueue للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dask_jobqueue`.
